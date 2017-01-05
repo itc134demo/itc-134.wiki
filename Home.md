@@ -2,14 +2,14 @@
 # Quarter Lecture Concepts
 
               
-File systems
+[File systems] 
 
-Process management
+[Process management]
 
-Permissions
+[Permissions]
 
-Network
+[Network]
 
-resources: CPU, Mem, Disk
+[Resources]: CPU, Mem, Disk
 
-Abstractions: Zones, containers, java and VM's.
+[Abstractions]: Zones, containers, java and VM's.
