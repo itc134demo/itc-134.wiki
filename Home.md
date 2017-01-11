@@ -16,7 +16,7 @@
 
 ```
  Note: you can use tripple backticks ```
-                              whatever you would like
+                              to write whatever you would like
                  and keep
 your formatting......     .....                .....
 
