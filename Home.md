@@ -15,10 +15,10 @@
 [[Abstractions]]: Zones, containers, java and VM's.
 
 ```
-<verbatim> Note: you can use the verbatim tag to write
+ Note: you can use tripple backticks \`\`\`
                               whatever you would like
                  and keep
 your formatting......     .....                .....
-</verbatim>
+
 
 ```
