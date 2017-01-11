@@ -15,7 +15,7 @@
 [[Abstractions]]: Zones, containers, java and VM's.
 
 ```
- Note: you can use tripple backticks \`\`\`
+ Note: you can use tripple backticks \```
                               whatever you would like
                  and keep
 your formatting......     .....                .....
