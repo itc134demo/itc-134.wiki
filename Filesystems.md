@@ -5,6 +5,8 @@ C:\
 C:\users\me
 
 ## *nix
+![linux filesystem jpeg](https://libyphilip.files.wordpress.com/2015/06/linux-file-system-hierarchy-linux-file-structure-optimized1.jpg)
+
 /
 
 /home/me
