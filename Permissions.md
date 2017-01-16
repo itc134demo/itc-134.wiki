@@ -43,4 +43,5 @@ Will grant the user Administrator Delete and Write DAC permissions to file.
 icacls file /grant *S-1-1-0:(D,WDAC)
 ```
 
-Linux
+# Linux
+
