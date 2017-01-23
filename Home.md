@@ -14,6 +14,8 @@
 
 [[Abstractions]]: Zones, containers, java and VM's.
 
+[[GitNotes]]
+
 ```
  Note: you can use tripple backticks ```
                               to write whatever you would like
