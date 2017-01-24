@@ -8,3 +8,7 @@ But if I wanted to make it a separate line with its own formatting:
 ```
 git config --system http.sslcainfo "C:\Users\nbade\AppData\Local\Programs\Git\mingw64\ssl\certs\ca-bundle.crt
 ```
+
+
+## windows
+Delete working copy: `rmdir /s /q itc-134`
